@@ -96,6 +96,6 @@ Thank you, Nivin, for using our banking system!
 ---
 
 ## 🧑‍💻 Author
-**Name:** Nivin M.A  
+**Name:** Nivindharan A 
 **Department:** Computer Science & Engineering  
-**College Project:** Mini Project — Semester Assignment
+
